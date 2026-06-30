@@ -34,6 +34,14 @@ My current focus is making AI-assisted engineering feel less fragile and more us
 | [lwchat](https://github.com/linways/lwchat) | Zero-dependency Node.js CLI that connects Redmine issue work with Google Chat threads, with stable JSON output for AI agents. |
 | [lw-redmine](https://github.com/linways/lw-redmine) | Redmine CLI and MCP server built for agents: typed errors, stable JSON envelopes, installable skills, and non-interactive command behavior. |
 
+## Other Presentable Public Work
+
+| Project | What it shows |
+| --- | --- |
+| [pc-doctor](https://github.com/sibincbaby/pc-doctor) | Single-file Linux health and anti-freeze toolkit for low-RAM developer laptops. |
+| [svg-lab](https://github.com/sibincbaby/svg-lab) | Local browser SVG editor for recoloring paths, adding padding, previewing backgrounds, and exporting edited SVGs. |
+| [ai-core-flutter](https://github.com/sibincbaby/ai-core-flutter) | Provider-agnostic Flutter/Dart SDK for LLM chat, streaming, tool calling, structured output, and cost tracking. |
+
 ## Recent Work Signals
 
 - Agent workflow tooling: `flutter-superpowers`, `ccplug`, `csess`, `tip-coder`.
