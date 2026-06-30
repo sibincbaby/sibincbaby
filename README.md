@@ -27,10 +27,17 @@ My current focus is making AI-assisted engineering feel less fragile and more us
 | [ccplug](https://github.com/sibincbaby/ccplug) | Rust CLI for trimming Claude Code plugin/skill context per project so large workspaces stay lighter and more intentional. |
 | [csess](https://github.com/sibincbaby/csess) | Fast Rust CLI for listing and reading Claude Code sessions with JSON output designed for scripts and agents. |
 
+## Recent Professional Tooling
+
+| Project | What it shows |
+| --- | --- |
+| [lwchat](https://github.com/linways/lwchat) | Zero-dependency Node.js CLI that connects Redmine issue work with Google Chat threads, with stable JSON output for AI agents. |
+| [lw-redmine](https://github.com/linways/lw-redmine) | Redmine CLI and MCP server built for agents: typed errors, stable JSON envelopes, installable skills, and non-interactive command behavior. |
+
 ## Recent Work Signals
 
 - Agent workflow tooling: `flutter-superpowers`, `ccplug`, `csess`, `tip-coder`.
-- AI/dev infrastructure: `voice-coder`, `devgate`, `lwchat`, `lwdb`.
+- AI/dev infrastructure: `voice-coder`, `devgate`, `lwchat`, `lw-redmine`, `lwdb`.
 - Local-first privacy apps: `mycards` / KeepMyCards, plus finance and personal-data experiments that stay off the front page until polished.
 
 ## Toolbox
